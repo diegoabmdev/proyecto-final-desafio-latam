@@ -1,0 +1,36 @@
+.imgWrap {
+  height: 190px;
+  background: #e5e1d8;
+}
+
+.imgPlaceholder {
+  font-size: 32px;
+  color: #bbb;
+}
+
+.cardBody {
+  display: block;
+  padding: 10px 12px;
+}
+
+.cardTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111;
+}
+
+.cardPrice {
+  font-size: 15px;
+  font-weight: 800;
+  color: #111;
+}
+
+.cardDesc {
+  font-size: 11px;
+  color: #888;
+}
+
+.cardLocation {
+  font-size: 11px;
+  color: #777;
+}

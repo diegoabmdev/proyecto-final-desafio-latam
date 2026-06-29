@@ -1,0 +1,54 @@
+.footer {
+  background: var(--mkt-dark);
+  margin-top: auto;
+}
+
+.topRow {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.brandName { font-size: 15px; }
+
+.logoIcon {
+  width: 28px;
+  height: 28px;
+  background: var(--mkt-green);
+}
+
+.description {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.socialBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 15px;
+}
+
+.colTitle { font-size: 13px; }
+
+.colLink {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 13px;
+}
+
+.copyright {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 12px;
+}
+
+.portfolioLink {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.portfolioLink:hover {
+  color: #fff;
+  text-decoration: underline;
+}
