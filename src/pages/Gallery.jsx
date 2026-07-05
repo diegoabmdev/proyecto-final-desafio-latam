@@ -214,7 +214,7 @@ const Gallery = () => {
           {/* Área de productos */}
           <div className="gal-products">
             {loading ? (
-              <PostCardSkeleton count={8} />
+              <PostCardSkeleton count={10} />
             ) : posts.length > 0 ? (
               <div className="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-xl-5 g-3">
                 {posts.map((post) => (
